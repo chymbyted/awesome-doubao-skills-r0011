@@ -24,3 +24,11 @@ Write internal communications with the company's own formats: 3P updates, compan
 [Skill 仓库](https://github.com/chymbyted/skill-r0011-p36)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0011-p36/releases/latest/download/skill.zip)
+
+## contract-precheck
+
+合同用印前核对表（电子签约台）：读取电子签约台合同清单与供应商登记表，逐份核对对方名称、结算账户、开户行、合同金额与大写金额，输出带差异说明的用印前核对表（xlsx）。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0011-p51)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0011-p51/releases/latest/download/skill.zip)
