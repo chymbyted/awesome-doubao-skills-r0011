@@ -16,3 +16,11 @@ Excel 工作簿技能：读写 .xlsx/.csv 表格，用 openpyxl 建模、公式�
 [Skill 仓库](https://github.com/chymbyted/skill-r0011-p22)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0011-p22/releases/latest/download/skill.zip)
+
+## internal-comms
+
+Write internal communications with the company's own formats: 3P updates, company newsletters, FAQ answers, incident reports and general status updates.
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0011-p36)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0011-p36/releases/latest/download/skill.zip)
