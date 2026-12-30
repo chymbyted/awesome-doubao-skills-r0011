@@ -55,3 +55,11 @@ frontend-design：为内部展示页、活动页与宣传页提供有辨识度�
 [Skill 仓库](https://github.com/chymbyted/skill-r0011-p125)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0011-p125/releases/latest/download/skill.zip)
+
+## pptx
+
+演示文稿（.pptx/.potx）创建、编辑与内容读取技能：幻灯片内容抽取、模板套用、版式与校验脚本
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0011-p141)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0011-p141/releases/latest/download/skill.zip)
