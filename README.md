@@ -47,3 +47,11 @@ incident-review: internal communications and incident review report writing skil
 [Skill 仓库](https://github.com/chymbyted/skill-r0011-p94)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0011-p94/releases/latest/download/skill.zip)
+
+## frontend-design
+
+frontend-design：为内部展示页、活动页与宣传页提供有辨识度的前端视觉设计指引，涵盖设计计划、排版配色、动效克制与自检。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0011-p125)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0011-p125/releases/latest/download/skill.zip)
