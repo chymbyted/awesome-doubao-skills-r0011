@@ -19,12 +19,11 @@ Excel 工作簿技能：读写 .xlsx/.csv 表格，用 openpyxl 建模、公式�
 
 ## internal-comms
 
-Write internal communications with the company's own formats: 3P updates, company newsletters, FAQ answers, incident reports and general status updates.
+internal-comms：写公司内部通讯、状态通报、FAQ 与事故通报的格式与范例（含 SKILL.md 与 examples）。下载 skill.zip 解压到本地技能目录后按 SKILL.md 的步骤使用。
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0011-p36)
+[Skill 仓库](https://github.com/chymbyted/skill-r0011-p109)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0011-p36/releases/latest/download/skill.zip)
-
+[安装 Skill](https://github.com/chymbyted/skill-r0011-p109/releases/latest/download/skill.zip)
 ## contract-precheck
 
 合同用印前核对表（电子签约台）：读取电子签约台合同清单与供应商登记表，逐份核对对方名称、结算账户、开户行、合同金额与大写金额，输出带差异说明的用印前核对表（xlsx）。
