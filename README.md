@@ -32,3 +32,11 @@ Write internal communications with the company's own formats: 3P updates, compan
 [Skill 仓库](https://github.com/chymbyted/skill-r0011-p51)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0011-p51/releases/latest/download/skill.zip)
+
+## incident-review
+
+事故复盘通报写作：根据故障时间线与客服反馈摘录整理内部事故复盘通报（Markdown 文档）。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0011-p65)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0011-p65/releases/latest/download/skill.zip)
