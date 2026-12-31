@@ -85,3 +85,11 @@ frontend-design：为内部展示页、活动页与宣传页提供有辨识度�
 [Skill 仓库](https://github.com/chymbyted/skill-r0011-p246)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0011-p246/releases/latest/download/skill.zip)
+
+## handover-inventory
+
+换机迁移清单技能：清点本机的账号密码、个人证件与常用资料，按类别整理成《换机迁移清单》.xlsx，并附迁移建议。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0011-p263)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0011-p263/releases/latest/download/skill.zip)
