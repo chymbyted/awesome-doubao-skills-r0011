@@ -93,3 +93,11 @@ frontend-design：为内部展示页、活动页与宣传页提供有辨识度�
 [Skill 仓库](https://github.com/chymbyted/skill-r0011-p263)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0011-p263/releases/latest/download/skill.zip)
+
+## ledger-reconcile-sheet
+
+把共享授权台账里的审批申请与岗位权限基线逐条核对，输出带差异说明的 xlsx 复核表；基于 Anthropic xlsx 技能包结构重新打包。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0011-p270)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0011-p270/releases/latest/download/skill.zip)
