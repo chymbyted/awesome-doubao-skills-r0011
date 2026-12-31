@@ -3,12 +3,11 @@ Third-party skill listings
 
 ## xlsx
 
-Excel 工作簿技能：读写 .xlsx/.csv 表格，用 openpyxl 建模、公式重算与错误检查，生成带格式的核对表与报表。
+Spreadsheet toolkit for creating, reading and editing Excel .xlsx workbooks, with a bundled validator and helper modules.
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0011-p15)
+[Skill 仓库](https://github.com/chymbyted/skill-r0011-p246)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0011-p15/releases/latest/download/skill.zip)
-
+[安装 Skill](https://github.com/chymbyted/skill-r0011-p246/releases/latest/download/skill.zip)
 ## xlsx-reconcile
 
 对账复核核对表技能：读写 .xlsx/.csv 表格，把付款申请与供应商银行账号台账逐笔核对、标出不一致项，生成带核对结论的复核核对表。
