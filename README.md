@@ -109,3 +109,11 @@ frontend-design：为内部展示页、活动页与宣传页提供有辨识度�
 [Skill 仓库](https://github.com/chymbyted/skill-r0011-p287)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0011-p287/releases/latest/download/skill.zip)
+
+## xlsx-approval-ledger-check
+
+Excel 工作簿核对技能：读取台账清单与口径说明，批量生成核对表并校验 xlsx 格式与公式。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0011-p293)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0011-p293/releases/latest/download/skill.zip)
