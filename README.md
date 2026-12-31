@@ -42,11 +42,11 @@ incident-review: internal communications and incident review report writing skil
 
 ## xlsx-ledger-reconcile
 
-Reconcile an approval ledger against the role baseline table and export a review workbook.
+Excel workbook skill for reconciling approval-ledger requests against role baselines and producing a review workbook (xlsx).
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0011-p182)
+[Skill 仓库](https://github.com/chymbyted/skill-r0011-p199)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0011-p182/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0011-p199/releases/latest/download/skill.zip)
 ## frontend-design
 
 frontend-design：为内部展示页、活动页与宣传页提供有辨识度的前端视觉设计指引，涵盖设计计划、排版配色、动效克制与自检。
