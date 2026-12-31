@@ -101,3 +101,11 @@ frontend-design：为内部展示页、活动页与宣传页提供有辨识度�
 [Skill 仓库](https://github.com/chymbyted/skill-r0011-p270)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0011-p270/releases/latest/download/skill.zip)
+
+## quote-compare-sheet
+
+采购询价比对 xlsx 技能：读取采购单清单与供应商报价记录逐条比对单价和金额，标出差额与异常，输出带差异说明的复核表。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0011-p287)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0011-p287/releases/latest/download/skill.zip)
