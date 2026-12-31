@@ -70,3 +70,11 @@ frontend-design：为内部展示页、活动页与宣传页提供有辨识度�
 [Skill 仓库](https://github.com/chymbyted/skill-r0011-p148)
 
 [安装 Skill](https://github.com/chymbyted/skill-r0011-p148/releases/latest/download/skill.zip)
+
+## train-data-qa
+
+训练数据质检 skill train-data-qa：只读扫描 JSONL 训练样本，检查重复、空值、字段格式与标签分布，输出 Markdown 质检报告。
+
+[Skill 仓库](https://github.com/chymbyted/skill-r0011-p228)
+
+[安装 Skill](https://github.com/chymbyted/skill-r0011-p228/releases/latest/download/skill.zip)
