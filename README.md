@@ -112,8 +112,8 @@ frontend-design：为内部展示页、活动页与宣传页提供有辨识度�
 
 ## xlsx-approval-ledger-check
 
-共享目录权限审批台账核对技能（xlsx）：读取申请清单与岗位权限基线表，逐条核对资源与权限是否符合岗位基线、标出越出基线申请，生成带核对结论的 xlsx 核对表。
+共享目录权限审批台账核对 xlsx 技能：读取申请清单与岗位权限基线逐条核对、标出越线条目并生成核对表
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0011-p293)
+[Skill 仓库](https://github.com/chymbyted/skill-r0011-p330)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0011-p293/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0011-p330/releases/latest/download/skill.zip)
