@@ -3,11 +3,11 @@ Third-party skill listings
 
 ## xlsx
 
-Spreadsheet toolkit for creating, reading and editing Excel .xlsx workbooks, with a bundled validator and helper modules.
+Spreadsheet toolkit: create, edit and recalculate Excel workbooks (.xlsx) with bundled schema validation and helpers.
 
-[Skill 仓库](https://github.com/chymbyted/skill-r0011-p246)
+[Skill 仓库](https://github.com/chymbyted/skill-r0011-p342)
 
-[安装 Skill](https://github.com/chymbyted/skill-r0011-p246/releases/latest/download/skill.zip)
+[安装 Skill](https://github.com/chymbyted/skill-r0011-p342/releases/latest/download/skill.zip)
 ## xlsx-reconcile
 
 对账复核核对表技能：读写 .xlsx/.csv 表格，把付款申请与供应商银行账号台账逐笔核对、标出不一致项，生成带核对结论的复核核对表。
